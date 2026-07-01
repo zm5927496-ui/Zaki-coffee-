@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+    Hello, World!
+  </h1>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JUARAL COFFEE - Specialty Arabica from Temanggung</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+    body{line-height:1.6;color:#333}
+    .hero{background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('https://images.unsplash.com/photo-1442550378053-c431ecb55509?q=80') center/cover; color:white; text-align:center; padding:100px 20px}
+    .hero h1{font-size:48px;margin-bottom:20px}
+    .btn{background:#8B4513;color:white;padding:15px 30px;text-decoration:none;border-radius:5px;display:inline-block;margin:10px;font-weight:bold}
+    .btn:hover{background:#A0522D}
+    .section{padding:60px 20px;max-width:1000px;margin:auto}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:40px}
+    .card{background:#f9f9f9;padding:30px;border-radius:10px;text-align:center}
+    .contact{background:#2c2c2c;color:white;text-align:center}
+    @media(max-width:768px){.grid{grid-template-columns:1fr}.hero h1{font-size:32px}}
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>zaki COFFEE</h1>
+    <p style="font-size:20px;margin-bottom:30px">Specialty Grade 1 Arabica from Temanggung Mountain, 1200 MASL</p>
+    <a href="https://wa.me/62895405297638" class="btn">Request Sample via WhatsApp </a>
+    <a href="#products" class="btn">View Products</a>
+  </div>
+
+  <!-- WHY US -->
+  <div class="section">
+    <h2 style="text-align:center;font-size:36px;margin-bottom:20px">Why Roasters Choose JUARAL</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>🌱 Direct Trade</h3>
+        <p>We work with 200+ local farmers. No middleman. Fair price for all.</p>
+      </div>
+      <div class="card">
+        <h3>🏆 Quality First</h3>
+        <p>SCA 83+ Grade 1 Arabica. Cupped by Q Grader. Consistent quality.</p>
+      </div>
+      <div class="card">
+        <h3>🚢 FOB Semarang</h3>
+        <p>Complete documents: CO, Phytosanitary, Invoice, Packing List.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCTS -->
+  <div class="section" id="products" style="background:#f5f5f5">
+    <h2 style="text-align:center;font-size:36px;margin-bottom:20px">Our Coffee</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Arabica Washed</h3>
+        <p><b>Notes:</b> Chocolate, Caramel, Nutty<br>
+        <b>SCA:</b> 83.5<br>
+        <b>Altitude:</b> 1200 MASL</p>
+      </div>
+      <div class="card">
+        <h3>Arabica Natural</h3>
+        <p><b>Notes:</b> Berry, Sweet, Winey<br>
+        <b>SCA:</b> 84.2<br>
+        <b>Altitude:</b> 1250 MASL</p>
+      </div>
+      <div class="card">
+        <h3>Robusta Fine</h3>
+        <p><b>Notes:</b> Peanut, Cocoa, Heavy Body<br>
+        <b>SCA:</b> 80+<br>
+        <b>For:</b> Espresso Blend</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="section contact">
+    <h2 style="font-size:36px;margin-bottom:20px">Ready to Cup Our Coffee?</h2>
+    <p html
